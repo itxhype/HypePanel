@@ -1,4 +1,4 @@
-# ⚡ HypePanel v3.0 (Hybrid Edition)
+# ⚡ HypePanel v1.0 (Hybrid Edition)
 
 **HypePanel** is a Pterodactyl-grade cloud & game server control panel built with Node.js, Socket.IO, and Tailwind CSS. Supports both **Docker Mode** and **Native (Non-Docker) Mode** out of the box.
 
